@@ -1,0 +1,14 @@
+# Local Vault Secrets & Databases
+.vault_secrets.env
+.env
+*.db
+*.db-journal
+*.db-wal
+
+# Generated Reports (sample outputs kept selectively)
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.venv/
+
