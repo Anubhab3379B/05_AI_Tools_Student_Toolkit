@@ -1,0 +1,41 @@
+sequence_no,teacher_id,full_name,grade_tier,subjects_semicolon_separated,homeroom_class,max_daily_periods
+1,TCH-2026-001-25C9,Teacher 01 (Placeholder),PRE_PRIMARY,Early Literacy;Early Numeracy;Creative Play & Art,Nursery-A,6
+2,TCH-2026-002-3163,Teacher 02 (Placeholder),PRE_PRIMARY,Early Literacy;Early Numeracy;Creative Play & Art,Nursery-B,6
+3,TCH-2026-003-5E2E,Teacher 03 (Placeholder),PRE_PRIMARY,Early Literacy;Early Numeracy;Creative Play & Art,KG-A,6
+4,TCH-2026-004-ADFB,Teacher 04 (Placeholder),PRE_PRIMARY,Early Literacy;Creative Play & Art,,6
+5,TCH-2026-005-A6CC,Teacher 05 (Placeholder),PRE_PRIMARY,Early Numeracy;Creative Play & Art,,6
+6,TCH-2026-006-3D48,Teacher 06 (Placeholder),PRIMARY,English;Second Language,Class 1-A,6
+7,TCH-2026-007-AAF3,Teacher 07 (Placeholder),PRIMARY,English;Physical Ed & Art,Class 2-A,6
+8,TCH-2026-008-2B03,Teacher 08 (Placeholder),PRIMARY,English;EVS & General Science,Class 3-A,6
+9,TCH-2026-009-E29B,Teacher 09 (Placeholder),PRIMARY,Mathematics;Computer Basics,Class 4-A,6
+10,TCH-2026-010-7C8F,Teacher 10 (Placeholder),PRIMARY,Mathematics;EVS & General Science,Class 5-A,6
+11,TCH-2026-011-2A55,Teacher 11 (Placeholder),PRIMARY,Mathematics;Physical Ed & Art;Computer Basics,,6
+12,TCH-2026-012-5B1D,Teacher 12 (Placeholder),PRIMARY,EVS & General Science;Second Language,,6
+13,TCH-2026-013-C892,Teacher 13 (Placeholder),PRIMARY,Second Language;Physical Ed & Art,,6
+14,TCH-2026-014-775F,Teacher 14 (Placeholder),PRIMARY,Computer Basics;English;Mathematics,,6
+15,TCH-2026-015-4508,Teacher 15 (Placeholder),MIDDLE,English;History & Civics,Class 6-A,6
+16,TCH-2026-016-50C3,Teacher 16 (Placeholder),MIDDLE,English;Geography,Class 7-A,6
+17,TCH-2026-017-73A9,Teacher 17 (Placeholder),MIDDLE,Mathematics;Computer Science,Class 8-A,6
+18,TCH-2026-018-F541,Teacher 18 (Placeholder),MIDDLE,Mathematics;General Science,Class 8-B,6
+19,TCH-2026-019-34C1,Teacher 19 (Placeholder),MIDDLE,General Science;Mathematics,,6
+20,TCH-2026-020-FD68,Teacher 20 (Placeholder),MIDDLE,General Science;Geography,,6
+21,TCH-2026-021-BF92,Teacher 21 (Placeholder),MIDDLE,History & Civics;English,,6
+22,TCH-2026-022-A99F,Teacher 22 (Placeholder),MIDDLE,Computer Science;History & Civics;Geography,,6
+23,TCH-2026-023-16AE,Teacher 23 (Placeholder),SECONDARY,Mathematics;Physics,Class 9-A,6
+24,TCH-2026-024-D6B1,Teacher 24 (Placeholder),SECONDARY,Mathematics;Economics,Class 9-B,6
+25,TCH-2026-025-EC84,Teacher 25 (Placeholder),SECONDARY,English;History & Civics,Class 10-A,6
+26,TCH-2026-026-6512,Teacher 26 (Placeholder),SECONDARY,Physics;Computer Science,Class 10-B,6
+27,TCH-2026-027-6425,Teacher 27 (Placeholder),SECONDARY,Chemistry;Biology,,6
+28,TCH-2026-028-6806,Teacher 28 (Placeholder),SECONDARY,Chemistry;Physics,,6
+29,TCH-2026-029-1CAA,Teacher 29 (Placeholder),SECONDARY,Biology;Chemistry,,6
+30,TCH-2026-030-E641,Teacher 30 (Placeholder),SECONDARY,History & Civics;Geography;Economics,,6
+31,TCH-2026-031-7C8F,Teacher 31 (Placeholder),SECONDARY,Geography;English;Computer Science,,6
+32,TCH-2026-032-80B4,Teacher 32 (Placeholder),SENIOR_SECONDARY,Mathematics;Physics,Class 11-A,6
+33,TCH-2026-033-E1C2,Teacher 33 (Placeholder),SENIOR_SECONDARY,Economics;Accountancy,Class 11-B,6
+34,TCH-2026-034-322D,Teacher 34 (Placeholder),SENIOR_SECONDARY,Physics;Chemistry,Class 12-A,6
+35,TCH-2026-035-3DC5,Teacher 35 (Placeholder),SENIOR_SECONDARY,Accountancy;Political Science,Class 12-B,6
+36,TCH-2026-036-3063,Teacher 36 (Placeholder),SENIOR_SECONDARY,Mathematics;Computer Science,,6
+37,TCH-2026-037-00C7,Teacher 37 (Placeholder),SENIOR_SECONDARY,Chemistry;Biology,,6
+38,TCH-2026-038-D9B2,Teacher 38 (Placeholder),SENIOR_SECONDARY,Biology;English,,6
+39,TCH-2026-039-C391,Teacher 39 (Placeholder),SENIOR_SECONDARY,English;Political Science;Economics,,6
+40,TCH-2026-040-12F6,Teacher 40 (Placeholder),SENIOR_SECONDARY,Computer Science;Accountancy;Political Science,,6
