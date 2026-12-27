@@ -1,0 +1,12 @@
+[project]
+name = "school-routine-optimizer"
+version = "1.0.0"
+description = "K-12 School Routine, Multi-Absentee Genetic Substitution Optimizer & Syllabus Accounting System"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+school-routine = "school_routine_app:main"
+school-portal = "web_portal:run_server"
+
